@@ -1,0 +1,360 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.body{
+  background-color: rgb(122, 240, 221);
+}
+
+.off-section{
+  display: block;
+  background-color: rgba(2, 15, 81, 0.95);
+  color: rgb(241, 193, 72);
+  font-size: 35px;
+  text-align: center;
+  padding: 3px;
+ }
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.left{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin:5px 10px 0 0;
+}
+
+.banner{
+  width: 400px;
+  height: 350px;
+  margin-left: 55px;
+  margin-bottom: 4px;
+  border-radius: 20px 20px 20px 20px;
+}
+
+.banner:hover{
+  box-shadow: 10px 10px 10px rgb(74, 71, 62);
+  transition: all 0.4s ease-in;
+}
+
+.right{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 30px;
+  margin-right: 25px;
+  text-decoration: none;
+}
+
+.right li{
+  list-style: none;
+  margin: 5px;
+  padding: 5px 10px;
+ 
+}
+
+.right li a:hover{
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  background-color: rgba(2, 15, 81, 0.95);
+  border-radius: 5px;
+  transition: all 0.3s ease-in;
+}
+
+
+.Categories{
+  display: flex;
+  height: 50px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: rgb(241, 193, 72);
+}
+
+.Categories li{
+  list-style: none;
+}
+
+.Categories li a{
+  list-style: none;
+  gap: 20px;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s ease-in;
+}
+  
+.Categories li a:hover{
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  border-radius: 2px;
+  transform: translateY(-4px);
+}
+
+.main{
+  height: 70vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content:flex-start;
+  gap: 60px;
+  margin-left: 40px;
+
+}
+
+.main-img{
+  height: 400px;
+  width: 400px;
+  border-radius: 20px 20px 20px 20px;
+}
+
+.main-img:hover{
+   box-shadow: 10px 10px 10px rgb(74, 71, 62);
+  transition: all 0.4s ease-in;
+
+}
+
+.additional{
+  width: 500px;
+  letter-spacing: 1.5px;
+  font-size: 20px;
+  text-decoration:none ;
+  color: rgba(2, 15, 81, 0.95);
+  text-align: justify;
+
+ }
+
+ .additional p{
+  margin-bottom: 20px;
+  font-size: 25px;
+  padding: 10px;
+  margin-left: 45px;
+ }
+
+ .additional  p:hover{
+  color: rgb(241, 193, 72);
+  background-color: rgba(2, 15, 81, 0.95); 
+  border-radius: 5px 5px 5px 5px;
+  box-shadow: 5.5px 5.5px 5.5px rgb(74, 71, 62);
+ }
+
+ .Featured{
+  text-align: center;
+  font-size: 40px;
+  height: 50px;
+  width: 100%;
+  background-color: rgb(241, 193, 72);
+  color: rgba(2, 15, 81, 0.95);
+ }
+
+ .Product{
+  width: 100%;
+  height: 80vh;
+ }
+
+ .Products{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+ }
+
+ .Prod-img{
+    height: 400px;
+    width: 300px;
+    margin-top: 15px;
+    border-radius: 20px 20px 20px 20px;
+   }
+
+  .Prod-img:hover{
+   box-shadow: 10px 10px 10px rgb(74, 71, 62);
+   transition: 1s;
+   color: rgb(230, 171, 22);
+  }
+
+  .Buy{
+    font-size: 20px;
+    margin-top: 4px;
+  }
+
+  .Buy:hover{
+     color: rgb(142, 103, 3);
+  }
+
+.Lakshmi{
+  text-align: center;
+  font-size: 30px;
+  height: 45px;
+  width: 100%;
+  background-color: rgb(241, 193, 72);
+  color: rgba(2, 15, 81, 0.95);;
+ }
+
+ .Pujan{
+  width: 100%;
+  height: 55vh;
+ }
+
+ .photos{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 5px;
+ }
+
+ .flower{
+    height: 300px;
+    width: 450px;
+    margin-top: 5px;
+    border-radius: 20px 20px 20px 20px;
+   }
+
+  .flower:hover{
+   box-shadow: 10px 10px 10px rgb(74, 71, 62);
+   color: rgb(230, 171, 22);
+  }
+
+  .Fresh{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  .Fresh:hover{
+   color: rgb(142, 103, 3);;
+  }
+
+  .contact{
+    width: 100%;
+    height: 65vh;
+  }
+
+  .cont-head{
+  text-align: center;
+  font-size: 40px;
+  height: 50px;
+  width: 100%;
+  background-color: rgba(2, 15, 81, 0.95);
+  color: rgb(241, 193, 72); 
+  }
+
+  .form{
+    width: 550px;
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .contact label{
+    font-size: 25px;
+    margin-left: -210px;
+    margin-top: 15px;
+}
+  
+.contact input{
+  width: 300px;
+  padding: 10px;
+  border: 2px solid rgba(2, 15, 81, 0.95);
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.feed{
+  margin-top: 10px;
+  border-radius: 2px;
+  color:rgba(2, 15, 81, 0.95);
+  border-radius: 5px;
+}
+
+.form-btn{
+  padding: 8px 15px;
+  margin: 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  color: rgba(2, 15, 81, 0.95);
+}
+
+.form-btn:hover{
+  color: white;
+  background-color:rgba(2, 15, 81, 0.95);
+}
+
+.para2{
+  position: absolute;
+  width: 500px;
+  left: 40px;
+  margin-top: 40px;
+  letter-spacing: 1.5px;
+  font-size: 20px;
+  text-decoration:none ;
+  color: rgba(2, 15, 81, 0.95);
+}
+
+.footer{
+  width: 100%;
+  height: 35vh;
+  background-color: rgba(2, 15, 81, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links{
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  grid-template-rows: 30px 30px 30px;
+  margin-left: 50px;
+  color: rgb(241, 193, 72);
+}
+
+.links li{
+  list-style: none;
+}
+
+.links li a{
+  text-decoration: none;
+  font-size: 20px;
+   color:white;
+   display: inline-block;
+   transition: all 0.2s ease-in;
+}
+
+.links li a:hover{
+  transform: scale(1.1);
+  text-decoration: underline;
+  color: rgb(241, 193, 72);
+}
+
+.icons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.icons a{
+  font-size: 35px;
+  color:white;
+  margin-right: 50px;
+  transition: all 0.2s ease-in;
+}
+
+.icons a:hover{
+   color:whitesmoke;
+   transform: scale(1.2);
+}
